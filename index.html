@@ -1,0 +1,19 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8">
+<title>País Digital Morfeu</title>
+<body style="font-family:sans-serif;max-width:640px;margin:40px auto;padding:0 16px">
+<h1>🌍 País Digital Morfeu</h1>
+<p>Subcamadas da internet como um país protegido: <b>fronteira</b> (portas),
+<b>alfândega</b> (dados), <b>guarda</b> (servidor), <b>cofre</b> (banco) e
+<b>cidades</b> (páginas com a Mosca). Aberto para ajudar a internet inteira:
+os países trocam só hashes de ameaça, sem dado pessoal.</p>
+<label>Testar a alfândega: <input id="t" size="40" placeholder="digite algo"></label>
+<button onclick="testar()">Entrar no país</button>
+<p id="r"></p>
+<script>
+const mau=["or 1=1","union select","drop table","<script","javascript:","../../","document.cookie"];
+function testar(){const v=document.getElementById('t').value.toLowerCase();
+document.getElementById('r').textContent=mau.some(x=>v.includes(x))
+?"🛑 Alfândega bloqueou: ataque detectado. Mosca alertou."
+:"✅ Carga liberada. Bem-vindo ao país protegido.";}
+console.log("🪰 Mosca ativa nesta cidade");
+</script></body></html>
