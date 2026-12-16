@@ -142,3 +142,7 @@ if __name__ == "__main__":
     print(pais.cofre(cidadao, "contato teste@exemplo.com"))
     print(pais.registrar_cidade("minha-pagina", True))
     print("ameacas compartilhadas (so hash):", pais.compartilhar_ameacas())
+
+class Enxame:
+    def __init__(self,n=100): self.moscas=n
+    def vigiar(self): return f"{self.moscas} moscas vigiando o pais"
