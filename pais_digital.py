@@ -144,5 +144,5 @@ if __name__ == "__main__":
     print("ameacas compartilhadas (so hash):", pais.compartilhar_ameacas())
 
 class Enxame:
-    def __init__(self,n=100): self.moscas=n
+    def __init__(self,n=1000): self.moscas=n
     def vigiar(self): return f"{self.moscas} moscas vigiando o pais"
